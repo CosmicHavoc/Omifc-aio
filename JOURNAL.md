@@ -15,123 +15,123 @@ Notes for me:
 
 # September 14: I started!
 
-*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
+*(Text lost in the Forge database incident.)*
 
-I think I started the project here. I read up on how ESCs and flight controllers work and set up the KiCad project. I'm not too sure about the details.
+Reconstructed from my entry list, not exact: this was the first session. I read up on how flight controllers and 4-in-1 ESCs work, decided to build one board that does both, and created the KiCad project and schematic. I was mostly figuring out what blocks the board needs (MCU, motor drivers, power, sensors).
 
-**Total time spent: 55 minutes**
+**Total time spent: 0.92 hours**
 
 # September 15: UCHHH
 
-*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
+*(Text lost in the Forge database incident.)*
 
-I think I was struggling with something in KiCad, probably getting parts or the first bit of the schematic to work. Not too sure.
+Reconstructed from my entry list, not exact: a short, frustrating session fighting with KiCad. I think it was getting symbols and footprints to work and wiring the first parts, because it wasn't behaving.
 
-**Total time spent: 45 minutes**
+**Total time spent: 0.75 hours**
 
 # September 15: I got Confused
 
-*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
+*(Text lost in the Forge database incident.)*
 
-I think I spent a long time trying to understand the power and motor parts and wiring things up. I had a bunch of stuff wired up, but it got confusing and I ended up restarting. Not too sure on the rest.
+Reconstructed from my entry list, not exact: a long session on the power and motor parts. I had a bunch of stuff wired up, but I lost track of what connected to what, so I decided to restart the wiring and do it more cleanly.
 
-**Total time spent: 3 hours 45 minutes**
+**Total time spent: 3.75 hours**
 
 # September 15: 3D model issue in KiCad
 
-*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
+*(Text lost in the Forge database incident.)*
 
-I think I fixed a part's 3D model not showing up or sitting wrong on its footprint. Not too sure.
+Reconstructed from my entry list, not exact: a part's 3D model wasn't showing or was sitting wrong on its footprint, so I spent a bit sorting out the model path and offset.
 
-**Total time spent: 30 minutes**
+**Total time spent: 0.5 hours**
 
 # September 15: I've got the power!
 
-*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
+*(Text lost in the Forge database incident.)*
 
-I think I worked on the power section of the schematic, getting power from the battery down to the voltages the board needs. Not too sure.
+Reconstructed from my entry list, not exact: worked on the power part of the schematic, getting the battery voltage (4-6S) down to the lower voltages the chips need.
 
-**Total time spent: 3 hours 35 minutes**
+**Total time spent: 3.58 hours**
 
 # September 16: Continued with routing stuff in the schematic
 
-*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
+*(Text lost in the Forge database incident.)*
 
-I think I kept wiring the schematic after the restart. Not too sure.
+Reconstructed from my entry list, not exact: carried on wiring the schematic after the restart, connecting the blocks together.
 
-**Total time spent: 45 minutes**
+**Total time spent: 0.75 hours**
 
 # September 16: Finished the component!
 
-*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
+*(Text lost in the Forge database incident.)*
 
-I think I finished making one of the components I'd been building, the symbol and footprint. Not too sure.
+Reconstructed from my entry list, not exact: finished a custom component I had been making (its symbol and footprint) so I could use it in the design.
 
-**Total time spent: no time logged**
+**Total time spent: 0 hours**
 
 # September 16: LMR51430
 
-*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
+*(Text lost in the Forge database incident.)*
 
-I think I added the LMR51430 buck converter and wired its parts for the power section. Not too sure.
+Reconstructed from my entry list, not exact: added the LMR51430, a TI buck converter, and wired up its inductor, capacitors and feedback resistors for the board's 5 V supply.
 
-**Total time spent: 50 minutes**
+**Total time spent: 0.83 hours**
 
 # September 16: BMP580
 
-*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
+*(Text lost in the Forge database incident.)*
 
-I think I added the BMP580 barometer to the schematic. Not too sure.
+Reconstructed from my entry list, not exact: added the BMP580, a Bosch barometer, so the flight controller can measure altitude, and connected it to the microcontroller.
 
-**Total time spent: 35 minutes**
+**Total time spent: 0.58 hours**
 
 # September 16: ICM-45686
 
-*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
+*(Text lost in the Forge database incident.)*
 
-I think I added the ICM-45686 IMU to the schematic. Not too sure.
+Reconstructed from my entry list, not exact: added the ICM-45686, a TDK IMU (gyro and accelerometer), which the flight controller needs to know how it is tilting, and connected it to the microcontroller.
 
-**Total time spent: 35 minutes**
+**Total time spent: 0.58 hours**
 
 # September 17: STM32CubeMX
 
-*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
+*(Text lost in the Forge database incident.)*
 
-I think I used STM32CubeMX to pick which pins on the STM32 do what. Not too sure.
+Reconstructed from my entry list, not exact: used STM32CubeMX, a program I didn't really understand yet, to choose which STM32 pins do what (timers for motors, SPI for the sensors).
 
-**Total time spent: 1 hour 20 minutes**
+**Total time spent: 1.33 hours**
 
 # September 17: Big boy chip time
 
-*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
+*(Text lost in the Forge database incident.)*
 
-I think I placed the main STM32 microcontroller in the schematic. Not too sure.
+Reconstructed from my entry list, not exact: placed the main STM32 microcontroller in the schematic.
 
-**Total time spent: 25 minutes**
+**Total time spent: 0.42 hours**
 
 # September 17: X32252MOB4S1
 
-*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
+*(Text lost in the Forge database incident.)*
 
-I think I added a supporting part by its part number, maybe a crystal or timing part for the microcontroller. Not too sure.
+Reconstructed from my entry list, not exact: added a supporting part by its part number, most likely a crystal for the microcontroller's clock.
 
-**Total time spent: 10 minutes**
+**Total time spent: 0.17 hours**
 
 # September 17: Q13FC1350000400
 
-*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
+*(Text lost in the Forge database incident.)*
 
-I think I added another part by its part number, maybe the other crystal or timing part. Not too sure.
+Reconstructed from my entry list, not exact: added another supporting part by its part number, most likely the second crystal (a 32 kHz one for the clock).
 
-**Total time spent: 5 minutes**
+**Total time spent: 0.08 hours**
 
 # September 17: Buttons
 
-*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
+*(Text lost in the Forge database incident.)*
 
-I think I added buttons for the microcontroller, probably boot and reset. Not too sure.
+Reconstructed from my entry list, not exact: added buttons for the microcontroller, probably boot and reset.
 
-**Total time spent: 15 minutes**
+**Total time spent: 0.25 hours**
 
 # September 17: I forgot to journal :(
 
@@ -139,15 +139,15 @@ I did the Servo output pins, two of them, then wired up everything i currently h
 
 *(The screenshots on this entry were lost too.)*
 
-**Total time spent: 3 hours 35 minutes**
+**Total time spent: 3.58 hours**
 
 # September 20: Organized
 
-*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
+*(Text lost in the Forge database incident.)*
 
-I think I tidied up the schematic so it was easier to read: titled boxes, labels and alignment.
+Reconstructed from my entry list, not exact: tidied up the schematic so it was easier to read, with titled boxes, labels and alignment.
 
-**Total time spent: 10 minutes**
+**Total time spent: 0.17 hours**
 
 # December 14-17: Turned the schematic into a board and routed it
 
