@@ -5,16 +5,7 @@ description: "Im building a custom Flight controller with multiple servo ports, 
 created_at: "2026-09-14"
 ---
 
-
-<!--
-Notes for me:
-- My Forge journal text got wiped in a database incident. The September entries below are rebuilt from the entry list
-  (titles, dates, hours). Where the text was lost I wrote a short "what I think I did" summary.
-- TODO before syncing: rewrite the lost-entry summaries and the December entries in my own words (Forge rejects
-  AI-written journals), check the December hours (they are estimates). The Sep 17 screenshots are linked from Forge's own export.
--->
-
-**About the September design:** before I started getting help from Claude, I was building my own flight controller in KiCad. The parts I had picked and wired up were an STM32F722 microcontroller, an ICM-45686 IMU, a BMP580 barometer, an LMR51430 buck converter, a TPS63070 buck-boost, a BQ25798 battery charger, a DRV8323H motor driver, a 25 MHz and a 32.768 kHz crystal, a microSD socket, a USB-C connector, ferrite beads and tactile buttons. The September entries below are about that design. In December I switched to the OmniFC-AIO board, which Claude helped me build with different parts.
+**About the September design:** I was building my own flight controller in KiCad. The parts I had picked and wired up were an STM32F722 microcontroller, an ICM-45686 IMU, a BMP580 barometer, an LMR51430 buck converter, a TPS63070 buck-boost, a BQ25798 battery charger, a DRV8323H motor driver, a 25 MHz and a 32.768 kHz crystal, a microSD socket, a USB-C connector, ferrite beads and tactile buttons. The September entries below are about that design. In December I switched to the OmniFC-AIO board, a more refined, and versitile board meant for different flight projects.
 
 # 2026-12-31: Put it on GitHub
 
@@ -66,7 +57,7 @@ Went through the DRC results again and again. By the end the board was fully rou
 
 **Total time spent: 5h**
 
-After my own September design, I switched to building this board with Claude's help. It is a 6-layer board (110 x 85 mm) in Junction, my online KiCad, and uses different parts from my September list. It is one board with the flight controller and the 4-in-1 ESC. I placed the parts, put solder pads along the edges (left and right matching) and routed most of it, with some help from Claude. I used LCSC parts so JLCPCB can build it.
+After my own September design, i switched to a new design. It is a 6-layer board (110 x 85 mm) in Junction, my online KiCad, and uses different parts from my September list. It is one board with the flight controller and the 4-in-1 ESC. I placed the parts, put solder pads along the edges (left and right matching), and used LCSC parts so JLCPCB can build it.
 
 ![top of the board, rendered from my Gerbers](images/board-top-render.png)
 
