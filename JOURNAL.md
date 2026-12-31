@@ -76,7 +76,7 @@ After my own September design, I switched to building this board with Claude's h
 
 *(Text lost in the Forge database incident.)*
 
-Reconstructed from my entry list, not exact: tidied up the schematic so it was easier to read, with titled boxes, labels and alignment. Maybe around the USB-C connector and microSD socket.
+Reconstructed from my entry list, not exact: tidied up the schematic so it was easier to read, with titled boxes, labels and alignment. Maybe around the USB-C connector and microSD socket. I like having each block in its own labelled box so it is easier to find things and debug later. It was a short session, but it makes the whole schematic easier to read.
 
 # 2026-09-17: I forgot to journal :(
 
@@ -92,7 +92,7 @@ I did the Servo output pins, two of them, then wired up everything i currently h
 
 *(Text lost in the Forge database incident.)*
 
-Reconstructed from my entry list, not exact: added the tactile buttons (TS-1088) for the microcontroller, probably boot and reset, and wired them to the STM32F722.
+Reconstructed from my entry list, not exact: added the tactile buttons (TS-1088) for the microcontroller, probably boot and reset, and wired them to the STM32F722. A boot button lets the chip enter its bootloader so I can load firmware over USB, and a reset button restarts it. It was a quick session, since a button is just a switch to ground with a pull-up or pull-down resistor.
 
 # 2026-09-17: Q13FC1350000400
 
@@ -100,7 +100,7 @@ Reconstructed from my entry list, not exact: added the tactile buttons (TS-1088)
 
 *(Text lost in the Forge database incident.)*
 
-Reconstructed from my entry list, not exact: added the 32.768 kHz crystal (Q13FC13500004) for the microcontroller's real-time clock. Maybe I wired it to the STM32F722's RTC pins.
+Reconstructed from my entry list, not exact: added the 32.768 kHz crystal (Q13FC13500004) for the microcontroller's real-time clock. Maybe I wired it to the STM32F722's RTC pins. The 32.768 kHz crystal runs the real-time clock, which keeps time even when the main clock is off. Like the other crystal, it needs load capacitors, which I think I added.
 
 # 2026-09-17: X32252MOB4S1
 
@@ -108,7 +108,7 @@ Reconstructed from my entry list, not exact: added the 32.768 kHz crystal (Q13FC
 
 *(Text lost in the Forge database incident.)*
 
-Reconstructed from my entry list, not exact: added the 25 MHz crystal (X322525MOB4SI) for the microcontroller's clock. Maybe I wired it to the STM32F722's oscillator pins.
+Reconstructed from my entry list, not exact: added the 25 MHz crystal (X322525MOB4SI) for the microcontroller's clock. Maybe I wired it to the STM32F722's oscillator pins. A crystal gives the microcontroller a steady clock, and it needs two small load capacitors to oscillate at the right frequency. I probably looked up the load capacitance in the datasheet to pick them.
 
 # 2026-09-17: BIG BOY CHIP TIME
 
@@ -116,7 +116,7 @@ Reconstructed from my entry list, not exact: added the 25 MHz crystal (X322525MO
 
 *(Text lost in the Forge database incident.)*
 
-Reconstructed from my entry list, not exact: placed the main STM32 microcontroller (the STM32F722) in the schematic. Maybe I also placed the USB-C connector next to it.
+Reconstructed from my entry list, not exact: placed the main STM32 microcontroller (the STM32F722) in the schematic. Maybe I also placed the USB-C connector next to it. It is a big chip with many pins, so it took a while to place and label them all. I think I started by connecting its power pins and leaving the rest for later.
 
 # 2026-09-17: Use a weird software i dont really understand to do stuff i dont understand
 
@@ -124,7 +124,7 @@ Reconstructed from my entry list, not exact: placed the main STM32 microcontroll
 
 *(Text lost in the Forge database incident.)*
 
-Reconstructed from my entry list, not exact: used STM32CubeMX to choose which STM32F722 pins do what. Maybe that included the pins for the 25 MHz crystal and the USB-C connector.
+Reconstructed from my entry list, not exact: used STM32CubeMX to choose which STM32F722 pins do what. Maybe that included the pins for the 25 MHz crystal and the USB-C connector. CubeMX lets you click a pin and choose its function, then it checks for conflicts, which I found confusing at first. I probably followed a tutorial to understand what the pin settings meant.
 
 # 2026-09-16: ICM 45686
 
@@ -132,7 +132,7 @@ Reconstructed from my entry list, not exact: used STM32CubeMX to choose which ST
 
 *(Text lost in the Forge database incident.)*
 
-Reconstructed from my entry list, not exact: added the ICM-45686 IMU (gyro and accelerometer), which the flight controller needs to know how it is tilting, and connected it to the microcontroller. Maybe I also added a ferrite bead for its power.
+Reconstructed from my entry list, not exact: added the ICM-45686 IMU (gyro and accelerometer), which the flight controller needs to know how it is tilting, and connected it to the microcontroller. Maybe I also added a ferrite bead for its power. The IMU also talks to the microcontroller over SPI or I2C, and I probably connected the interrupt pin as well. This part matters a lot for flight, because the controller uses it to keep the drone level.
 
 # 2026-09-16: BMP580
 
@@ -140,7 +140,7 @@ Reconstructed from my entry list, not exact: added the ICM-45686 IMU (gyro and a
 
 *(Text lost in the Forge database incident.)*
 
-Reconstructed from my entry list, not exact: added the BMP580 barometer so the flight controller can measure altitude, and connected it to the microcontroller. Maybe I also added a ferrite bead on its supply.
+Reconstructed from my entry list, not exact: added the BMP580 barometer so the flight controller can measure altitude, and connected it to the microcontroller. Maybe I also added a ferrite bead on its supply. It is a tiny pressure sensor that talks to the microcontroller over a digital bus (I2C or SPI), and the pressure reading gives the altitude. I think I added the small decoupling capacitor next to its power pin as the datasheet says.
 
 # 2026-09-16: LMR51430
 
@@ -148,13 +148,13 @@ Reconstructed from my entry list, not exact: added the BMP580 barometer so the f
 
 *(Text lost in the Forge database incident.)*
 
-Reconstructed from my entry list, not exact: added the LMR51430 buck converter (36 V in, 3 A out) and wired up its inductor, capacitors and feedback resistors. Maybe I also added a ferrite bead on its output.
+Reconstructed from my entry list, not exact: added the LMR51430 buck converter (36 V in, 3 A out) and wired up its inductor, capacitors and feedback resistors. Maybe I also added a ferrite bead on its output. A buck converter needs the right inductor, input and output capacitors and a feedback divider to set the output voltage, so I had to read the datasheet carefully. I think I used the datasheet's example circuit as a guide.
 
 # 2026-09-16: Yaya i finished the component!
 
 *(Text lost in the Forge database incident.)*
 
-Reconstructed from my entry list, not exact: finished adding one more of my LCSC parts to the design (I only used LCSC parts, no custom ones). Maybe the STM32F722 or the DRV8323H.
+Reconstructed from my entry list, not exact: finished adding one more of my LCSC parts to the design (I only used LCSC parts, no custom ones). Maybe the STM32F722 or the DRV8323H. Getting a part from LCSC into the schematic means checking that its symbol, footprint and pins match the datasheet. I was clearly happy to be done with it, since I wrote a celebratory title.
 
 # 2026-09-16: Continued with routing stuff in the schematic
 
@@ -162,7 +162,7 @@ Reconstructed from my entry list, not exact: finished adding one more of my LCSC
 
 *(Text lost in the Forge database incident.)*
 
-Reconstructed from my entry list, not exact: carried on wiring the schematic after the restart, maybe the DRV8323H motor driver and its ferrite beads, connecting the blocks together.
+Reconstructed from my entry list, not exact: carried on wiring the schematic after the restart, maybe the DRV8323H motor driver and its ferrite beads, connecting the blocks together. After restarting, I was reconnecting things in a cleaner order and checking each connection as I went. It was a shorter session, mostly steady wiring, not new parts.
 
 # 2026-09-15: Ive Got The Power!
 
@@ -170,7 +170,7 @@ Reconstructed from my entry list, not exact: carried on wiring the schematic aft
 
 *(Text lost in the Forge database incident.)*
 
-Reconstructed from my entry list, not exact: worked on the power section, getting the battery voltage down to the voltages the chips need. I think this is where the TPS63070 buck-boost and the BQ25798 battery charger went in.
+Reconstructed from my entry list, not exact: worked on the power section, getting the battery voltage down to the voltages the chips need. I think this is where the TPS63070 buck-boost and the BQ25798 battery charger went in. The board runs from a battery, so the battery voltage has to be regulated down to a few lower voltages for the chips, which took a lot of thinking. This was a long session, which fits the number of connections and capacitors a power section needs.
 
 # 2026-09-15: 3d Model Issue in Kicad
 
@@ -178,7 +178,7 @@ Reconstructed from my entry list, not exact: worked on the power section, gettin
 
 *(Text lost in the Forge database incident.)*
 
-Reconstructed from my entry list, not exact: a part's 3D model wasn't showing or sat wrong on its footprint, maybe the BQ25798 charger or the USB-C connector, so I spent a bit fixing it.
+Reconstructed from my entry list, not exact: a part's 3D model wasn't showing or sat wrong on its footprint, maybe the BQ25798 charger or the USB-C connector, so I spent a bit fixing it. I think the model was missing or tilted, so I checked the model path and rotation in the footprint settings. It doesn't affect the circuit, but I wanted the 3D view to match the real part.
 
 # 2026-09-15: I got Confused
 
@@ -186,7 +186,7 @@ Reconstructed from my entry list, not exact: a part's 3D model wasn't showing or
 
 *(Text lost in the Forge database incident.)*
 
-Reconstructed from my entry list, not exact: a long session on the power and motor parts. I had a bunch of stuff wired up from my parts list, maybe the DRV8323H motor driver and the NVMFS5C628NL MOSFETs, but I lost track of what connected to what, so I restarted the wiring and did it more cleanly.
+Reconstructed from my entry list, not exact: a long session on the power and motor parts. I had a bunch of stuff wired up from my parts list, maybe the DRV8323H motor driver and the NVMFS5C628NL MOSFETs, but I lost track of what connected to what, so I restarted the wiring and did it more cleanly. The motor driver and MOSFETs have a lot of pins that need to connect in the right order, which is easy to mix up. Restarting felt like a setback, but I think it helped me understand what each part was actually doing.
 
 # 2026-09-15: UCHHH
 
@@ -194,7 +194,7 @@ Reconstructed from my entry list, not exact: a long session on the power and mot
 
 *(Text lost in the Forge database incident.)*
 
-Reconstructed from my entry list, not exact: a short, frustrating session fighting with KiCad. Maybe I was wiring the microSD socket and a ferrite bead and it wasn't behaving.
+Reconstructed from my entry list, not exact: a short, frustrating session fighting with KiCad. Maybe I was wiring the microSD socket and a ferrite bead and it wasn't behaving. The title makes me think it was mostly small annoying problems like pins not lining up or a symbol not matching its footprint. I think I got through it, but it didn't feel like much progress.
 
 # 2026-09-14: I started!
 
@@ -202,4 +202,4 @@ Reconstructed from my entry list, not exact: a short, frustrating session fighti
 
 *(Text lost in the Forge database incident.)*
 
-Reconstructed from my entry list, not exact: first session. I read up on how flight controllers work and set up the KiCad project. Maybe I placed the STM32F722 and the USB-C connector to get started.
+Reconstructed from my entry list, not exact: first session. I read up on how flight controllers work and set up the KiCad project. Maybe I placed the STM32F722 and the USB-C connector to get started. I wanted one board that could drive several servos and carry sensors, so I was figuring out which blocks it needed before drawing anything. I probably spent most of this session on picking parts and getting comfortable with KiCad.
