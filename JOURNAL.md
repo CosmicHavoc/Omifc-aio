@@ -201,6 +201,4 @@ Ran my Gerbers through JLCDFM. First it said it could not parse the files becaus
 
 Made this repository with the KiCad project and the JLCPCB Gerbers in fab/, and made a cover image for Forge.
 
-![cover image](images/cover.png)
-
 **Total time spent: TODO hours (fill in)**
