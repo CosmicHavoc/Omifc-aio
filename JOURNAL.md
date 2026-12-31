@@ -13,6 +13,8 @@ Notes for me:
   AI-written journals), fill in the December hours, and add a screenshot to each September entry if I have one.
 -->
 
+**About the September design:** before I started getting help from Claude, I was building my own flight controller in KiCad. The parts I had picked and wired up were an STM32F722 microcontroller, an ICM-45686 IMU, a BMP580 barometer, an LMR51430 buck converter, a TPS63070 buck-boost, a BQ25798 battery charger, a DRV8323H motor driver, a 25 MHz and a 32.768 kHz crystal, a microSD socket, a USB-C connector, ferrite beads and tactile buttons. The September entries below are about that design. In December I switched to the OmniFC-AIO board, which Claude helped me build with different parts.
+
 # September 14: I started!
 
 *(Text lost in the Forge database incident.)*
@@ -33,7 +35,7 @@ Reconstructed from my entry list, not exact: a short, frustrating session fighti
 
 *(Text lost in the Forge database incident.)*
 
-Reconstructed from my entry list, not exact: a long session on the power and motor parts. I had a bunch of stuff wired up, but I lost track of what connected to what, so I decided to restart the wiring and do it more cleanly.
+Reconstructed from my entry list, not exact: a long session on the power and motor parts. I had a bunch of stuff wired up from my parts list, but I lost track of what connected to what, so I decided to restart the wiring and do it more cleanly.
 
 **Total time spent: 3.75 hours**
 
@@ -49,7 +51,7 @@ Reconstructed from my entry list, not exact: a part's 3D model wasn't showing or
 
 *(Text lost in the Forge database incident.)*
 
-Reconstructed from my entry list, not exact: worked on the power part of the schematic, getting the battery voltage (4-6S) down to the lower voltages the chips need.
+Reconstructed from my entry list, not exact: worked on the power part of the schematic, getting the battery voltage down to the lower voltages the chips need. I think this is where the power chips from my parts list (the buck and buck-boost converters and the battery charger) went in.
 
 **Total time spent: 3.58 hours**
 
@@ -73,7 +75,7 @@ Reconstructed from my entry list, not exact: finished a custom component I had b
 
 *(Text lost in the Forge database incident.)*
 
-Reconstructed from my entry list, not exact: added the LMR51430, a TI buck converter (36 V in, 3 A out), and wired up its inductor, capacitors and feedback resistors for the power section.
+Reconstructed from my entry list, not exact: added the LMR51430, a TI buck converter (36 V in, 3 A out), and wired up its inductor, capacitors and feedback resistors for the power section of my own design.
 
 **Total time spent: 0.83 hours**
 
@@ -129,7 +131,7 @@ Reconstructed from my entry list, not exact: added a 32.768 kHz crystal (Q13FC13
 
 *(Text lost in the Forge database incident.)*
 
-Reconstructed from my entry list, not exact: added buttons for the microcontroller, probably boot and reset.
+Reconstructed from my entry list, not exact: added tactile buttons for the microcontroller, probably boot and reset.
 
 **Total time spent: 0.25 hours**
 
@@ -151,7 +153,7 @@ Reconstructed from my entry list, not exact: tidied up the schematic so it was e
 
 # December 14-17: Turned the schematic into a board and routed it
 
-Made the 6-layer board (110 x 85 mm) in Junction, my online KiCad. It is one board with the flight controller and the 4-in-1 ESC. I placed the parts, put solder pads along the edges (left and right matching) and routed most of it, with some help from Claude. I used LCSC parts so JLCPCB can build it.
+After my own September design, I switched to building this board with Claude's help. It is a 6-layer board (110 x 85 mm) in Junction, my online KiCad, and uses different parts from my September list. It is one board with the flight controller and the 4-in-1 ESC. I placed the parts, put solder pads along the edges (left and right matching) and routed most of it, with some help from Claude. I used LCSC parts so JLCPCB can build it.
 
 ![top of the board, rendered from my Gerbers](images/board-top-render.png)
 
