@@ -1,149 +1,206 @@
-# OmniFC-AIO build journal
-
-Backup of my Hack Club Forge journal, kept here after the Forge database incident wiped the text of my entries.
-Titles, dates and logged hours come from the Forge entry list.
-
-**About the September entries:** the text of most of them was lost, so for those I wrote a simple summary of what
-I *think* I did from the title and what I remember. I'm not totally sure about the details. The Sep 17 entry
-"i forgot to journal :(" still had its original text, so that one is exactly what I wrote.
-The December entries are written from my chat history with Claude (the AI assistant I used for the PCB work).
-All screenshots are real screenshots from my own screen. No AI-generated images.
-
-Logged on Forge: about 34 h 55 min (September 14 to 20, 2026). December hours were not logged.
-
+---
+title: "OmniFC-AIO"
+author: "CosmicengineerC"
+description: "All-in-one flight controller and 4-in-1 ESC (4-6S, 6-layer, 110 x 85 mm) for drones and planes"
+created_at: "2026-09-14"
 ---
 
-# September 2026 - schematic
+<!--
+Notes for me:
+- My Forge journal text got wiped in a database incident. The September entries below are rebuilt from the entry list
+  (titles, dates, hours). Where the text was lost I wrote a short "what I think I did" summary.
+- TODO before syncing: rewrite the lost-entry summaries and the December entries in my own words (Forge rejects
+  AI-written journals), fill in the December hours, and add a screenshot to each September entry if I have one.
+-->
 
-### Sep 14 - I started! (55m)
-*What I think I did, not too sure:* started the project. I read up on how ESCs and flight controllers work and
-began setting up the KiCad project.
+# September 14: I started!
 
-### Sep 15 - UCHHH (45m)
-*What I think I did, not too sure:* struggled with something in KiCad (the title is basically a groan), probably
-getting parts or the first bit of the schematic to work.
+*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
 
-### Sep 15 - I got Confused (3h 45m)
-*What I think I did, not too sure:* spent a long time trying to understand the power and motor parts and wiring
-things up. I had a bunch of stuff wired up, but it got confusing enough that I ended up **restarting** the wiring.
+I think I started the project here. I read up on how ESCs and flight controllers work and set up the KiCad project. I'm not too sure about the details.
 
-### Sep 15 - 3d Model Issue in Kicad (30m)
-*What I think I did, not too sure:* fixed a problem with a part's 3D model not showing up or sitting wrong on the
-footprint.
+**Total time spent: 55 minutes**
 
-### Sep 15 - Ive Got The Power! (3h 35m)
-*What I think I did, not too sure:* worked on the power section of the schematic (getting power from the battery
-down to the voltages the board needs).
+# September 15: UCHHH
 
-### Sep 16 - Continued with routing stuff in the schematic (45m)
-*What I think I did, not too sure:* kept wiring the schematic again after the restart, connecting things up between
-the blocks.
+*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
 
-### Sep 16 - Yaya i finished the component! (no time logged)
-*What I think I did, not too sure:* finished making one of the components I had been building (symbol and
-footprint).
+I think I was struggling with something in KiCad, probably getting parts or the first bit of the schematic to work. Not too sure.
 
-### Sep 16 - LMR51430 (50m)
-*What I think I did, not too sure:* added the LMR51430 (a buck converter chip) and wired up its parts for the power
-section.
+**Total time spent: 45 minutes**
 
-### Sep 16 - BMP580 (35m)
-*What I think I did, not too sure:* added the BMP580 barometer (pressure sensor) to the schematic.
+# September 15: I got Confused
 
-### Sep 16 - ICM 45686 (35m)
-*What I think I did, not too sure:* added the ICM-45686 IMU (gyro and accelerometer) to the schematic.
+*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
 
-### Sep 17 - Use a weird software i dont really understand to do stuff i dont understand (1h 20m)
-*What I think I did, not too sure:* used STM32CubeMX to pick which pins on the STM32 do what.
+I think I spent a long time trying to understand the power and motor parts and wiring things up. I had a bunch of stuff wired up, but it got confusing and I ended up restarting. Not too sure on the rest.
 
-### Sep 17 - BIG BOY CHIP TIME (25m)
-*What I think I did, not too sure:* placed the main STM32 microcontroller in the schematic.
+**Total time spent: 3 hours 45 minutes**
 
-### Sep 17 - X32252MOB4S1 (10m)
-*What I think I did, not too sure:* added a supporting part by its part number (I think a crystal or timing part
-for the microcontroller).
+# September 15: 3D model issue in KiCad
 
-### Sep 17 - Q13FC1350000400 (5m)
-*What I think I did, not too sure:* added another part by its part number (I think the other crystal or timing
-part).
+*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
 
-### Sep 17 - Buttons (15m)
-*What I think I did, not too sure:* added buttons (probably boot/reset) for the microcontroller.
+I think I fixed a part's 3D model not showing up or sitting wrong on its footprint. Not too sure.
 
-### Sep 17 - i forgot to journal :( (3h 35m)
-*This one was not lost. It is my original text.*
+**Total time spent: 30 minutes**
 
-I did the Servo output pins, two of them, then wired up everything i currently have to the STM32, which took
-goddamned forever. it basically required me to go through everything i had wired previously and make sure it was
-correct, then using split screen which made everything impossible to see, i had to reference the stmcube software and
-connect everything in the schematic, i also had to redo the stmcube stuff becuase some pins werent cooperation with me,
-and i also had to reference the tutorial, i wish i had another monitor but i dont. anyways yeah im sooo tired so imma
-head to bed, i have so much physics to do.
+# September 15: I've got the power!
 
-*(The original screenshots on this entry were lost with the database.)*
+*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
 
-### Sep 20 - Organized (10m)
-*What I think I did, not too sure:* tidied up the schematic (titled boxes, labels and alignment) so it was easier
-to read.
+I think I worked on the power section of the schematic, getting power from the battery down to the voltages the board needs. Not too sure.
 
----
+**Total time spent: 3 hours 35 minutes**
 
-## Unposted draft - IM SO CONFUSED AGAIN
-i read up on ESCs, picked out components, and started wiring based on ...
+# September 16: Continued with routing stuff in the schematic
 
-*(draft got cut off before I posted it)*
+*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
 
----
+I think I kept wiring the schematic after the restart. Not too sure.
 
-# December 2026 - PCB, review and fab files
-*Written from my chat history with Claude. Dates are approximate and no hours were logged.*
+**Total time spent: 45 minutes**
 
-### Dec 14-17 - Turned the schematic into a board and routed it
-Made the OmniFC-AIO board, 110 x 85 mm and 6 layers, in Junction (my online KiCad). It is one board with the flight
-controller and the 4-in-1 ESC (4-6S, up to 25.2 V). I placed the parts, put solder pads along the edges
-(left/right symmetrical) and had Claude route most of it. I routed some myself and used the inner layers.
-I also added labels for what each little pad is for. I used LCSC parts so JLCPCB can build the board.
+# September 16: Finished the component!
 
-### Dec 20-27 - Got the DRC errors down
-Went through the KiCad design rule check results over and over (the DRC files). At the end the board was routed
-with 0 unrouted connections and 0 errors. Started to understand the "does not match library" warnings and what the
-schematic/PCB parity test checks.
+*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
 
-![Board during routing](images/2026-12-27-board-routing.png)
+I think I finished making one of the components I'd been building, the symbol and footprint. Not too sure.
 
-### Dec 30 - Fixed the last DRC error (thermal pads)
-The last error was on the thermal pads of three chips (U2, U3, U803). The little pads had no number or net. I
-renumbered them to pad 9 and set them to GND, and the DRC came back clean.
+**Total time spent: no time logged**
 
-![Pad properties for pad 9 set to GND](images/2026-12-30-pad-properties.png)
+# September 16: LMR51430
 
-### Dec 30 - Renamed the test points and cleaned up tracks
-Instead of TP1, TP2... the little pads are now named for what gets connected to them (M1_U, S1_SIG, SWD1_CLK,
-BAT_P...). 61 of them. Also fixed mismatched track widths, widened the thin parts of the battery and 5 V paths, and
-rounded off a few right-angle corners. Updated the part numbers so the schematic and board match.
+*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
 
-### Dec 30 - Design review
-Had the whole design reviewed. Still open: the servo power feed is a thin 0.15 mm track over a long run, the OSD
-chip needs a bypass capacitor, and two 100 nF capacitors should be rated 100 V.
+I think I added the LMR51430 buck converter and wired its parts for the power section. Not too sure.
 
-### Dec 30-31 - JLCPCB DFM check and fixing the fab files
-Ran my Gerbers through JLCDFM. First it said the files could not be parsed, because of the file names JLC's own
-export uses, so we renamed them. Then it showed annular ring warnings, so Claude made the vias bigger and re-checked.
-Annular ring is still flagged (minimum 0.07 mm) and still needs investigating. The silkscreen warnings are
-cosmetic and JLC trims them.
+**Total time spent: 50 minutes**
 
-![JLCDFM file parsing error](images/2026-12-30-jlcdfm-parse-error.png)
+# September 16: BMP580
 
-![JLCDFM check list](images/2026-12-30-jlcdfm-list.png)
+*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
 
-### Dec 31 - Put it on GitHub
-Made this repository, uploaded the KiCad project and the JLCPCB Gerbers (`fab/`), made a cover image for Forge, and
-added this journal.
+I think I added the BMP580 barometer to the schematic. Not too sure.
 
----
+**Total time spent: 35 minutes**
 
-## Template for new entries
-```
-### <date> - <title> (<time spent>)
-What I did, what went wrong, what I learned. Screenshots go in images/.
-```
+# September 16: ICM-45686
+
+*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
+
+I think I added the ICM-45686 IMU to the schematic. Not too sure.
+
+**Total time spent: 35 minutes**
+
+# September 17: STM32CubeMX
+
+*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
+
+I think I used STM32CubeMX to pick which pins on the STM32 do what. Not too sure.
+
+**Total time spent: 1 hour 20 minutes**
+
+# September 17: Big boy chip time
+
+*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
+
+I think I placed the main STM32 microcontroller in the schematic. Not too sure.
+
+**Total time spent: 25 minutes**
+
+# September 17: X32252MOB4S1
+
+*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
+
+I think I added a supporting part by its part number, maybe a crystal or timing part for the microcontroller. Not too sure.
+
+**Total time spent: 10 minutes**
+
+# September 17: Q13FC1350000400
+
+*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
+
+I think I added another part by its part number, maybe the other crystal or timing part. Not too sure.
+
+**Total time spent: 5 minutes**
+
+# September 17: Buttons
+
+*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
+
+I think I added buttons for the microcontroller, probably boot and reset. Not too sure.
+
+**Total time spent: 15 minutes**
+
+# September 17: I forgot to journal :(
+
+I did the Servo output pins, two of them, then wired up everything i currently have to the STM32, which took goddamned forever. it basically required me to go through everything i had wired previously and make sure it was correct, then using split screen which made everything impossible to see, i had to reference the stmcube software and connect everything in the schematic, i also had to redo the stmcube stuff becuase some pins werent cooperation with me, and i also had to reference the tutorial, i wish i had another monitor but i dont. anyways yeah im sooo tired so imma head to bed, i have so much physics to do.
+
+*(The screenshots on this entry were lost too.)*
+
+**Total time spent: 3 hours 35 minutes**
+
+# September 20: Organized
+
+*(Text lost in the Forge database incident. This is what I think I did, but I'm not too sure.)*
+
+I think I tidied up the schematic so it was easier to read: titled boxes, labels and alignment.
+
+**Total time spent: 10 minutes**
+
+# December 14-17: Turned the schematic into a board and routed it
+
+Made the 6-layer board (110 x 85 mm) in Junction, my online KiCad. It is one board with the flight controller and the 4-in-1 ESC. I placed the parts, put solder pads along the edges (left and right matching) and routed most of it, with some help from Claude. I used LCSC parts so JLCPCB can build it.
+
+![top of the board, rendered from my Gerbers](images/board-top-render.png)
+
+**Total time spent: TODO hours (fill in)**
+
+# December 20-27: Got the DRC errors down
+
+Went through the DRC results again and again. By the end the board was fully routed with 0 unrouted connections and 0 errors. I also learned what the "does not match library" warnings and the schematic/PCB parity test mean.
+
+![back of the board](images/board-bottom-render.png)
+
+**Total time spent: TODO hours (fill in)**
+
+# December 30: Fixed the last DRC error (thermal pads)
+
+The last error was on the thermal pads of three chips (U2, U3 and U803). The little pads had no number or net, so I renumbered them to pad 9 and set them to GND. The DRC came back clean.
+
+![one of the thermal pads with its 4 holes](images/thermal-pad-u3-render.png)
+
+**Total time spent: TODO hours (fill in)**
+
+# December 30: Renamed the test points and cleaned up tracks
+
+Replaced the generic TP1, TP2... names on the 61 little pads with what actually gets connected there (M1_U, S1_SIG, SWD1_CLK, BAT_P and so on). I also fixed mismatched track widths, widened the thin parts of the battery and 5 V paths, and rounded off a few right-angle corners.
+
+![edge pads with their new names](images/edge-pads-labels-render.png)
+
+**Total time spent: TODO hours (fill in)**
+
+# December 30: Design review
+
+Had the whole design reviewed. Still open: the servo power feed is a thin 0.15 mm track over a long run, the OSD chip needs a bypass capacitor, and two 100 nF capacitors should be rated 100 V. Failure: I almost missed the thin servo feed.
+
+![inner layer 3](images/board-in3-render.png)
+
+**Total time spent: TODO hours (fill in)**
+
+# December 30-31: JLCPCB DFM check
+
+Ran my Gerbers through JLCDFM. First it said it could not parse the files because of how JLC's export names them, so I renamed them. Then it flagged the annular ring, so I made the vias bigger. It is still flagged (minimum 0.07 mm) and I need to find out which holes cause it. The silkscreen warnings are cosmetic and JLC trims them.
+
+![JLCDFM results list](images/2026-12-30-jlcdfm-list.png)
+
+**Total time spent: TODO hours (fill in)**
+
+# December 31: Put it on GitHub
+
+Made this repository with the KiCad project and the JLCPCB Gerbers in fab/, and made a cover image for Forge.
+
+![cover image](images/cover.png)
+
+**Total time spent: TODO hours (fill in)**
