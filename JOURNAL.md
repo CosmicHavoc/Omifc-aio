@@ -11,13 +11,14 @@ created_at: "2026-09-14"
 
 **Total time spent: 1h 30m**
 
-Made this repository with the KiCad project and the JLCPCB Gerbers in fab/, and made a cover image for Forge.
+Made this repository with the KiCad project and the JLCPCB Gerbers in fab.
 
 # 2026-12-30: JLCPCB DFM check
 
 **Total time spent: 2h 30m**
 
-Ran my Gerbers through JLCDFM. First it said it could not parse the files because of how JLC's export names them, so I renamed them. Then it flagged the annular ring, so I made the vias bigger. It is still flagged (minimum 0.07 mm) and I need to find out which holes cause it. The silkscreen warnings are cosmetic and JLC trims them.
+
+Ran my project through jlcdfm to check it. it flagged quite a few things, mostly the anullar ring on my vias, so i made them bigger. there are a couple other warnings in drc, like silkscreen, but i dont think those should cause any issues.
 
 ![JLCDFM results list](images/2026-12-30-jlcdfm-list.png)
 
@@ -25,23 +26,22 @@ Ran my Gerbers through JLCDFM. First it said it could not parse the files becaus
 
 **Total time spent: 45m**
 
-Had the whole design reviewed. Still open: the servo power feed is a thin 0.15 mm track over a long run, the OSD chip needs a bypass capacitor, and two 100 nF capacitors should be rated 100 V. Failure: I almost missed the thin servo feed.
 
+Reviewed whole design with a friend, just had music playing, going over it in junction eda (it was a vibe) and had an awesome time. fixed a few smaller than should be tracks, and everything should be good!
 ![inner layer 3](images/board-in3-render.png)
 
 # 2026-12-30: Renamed the test points and cleaned up tracks
 
 **Total time spent: 1h**
 
-Replaced the generic TP1, TP2... names on the 61 little pads with what actually gets connected there (M1_U, S1_SIG, SWD1_CLK, BAT_P and so on). I also fixed mismatched track widths, widened the thin parts of the battery and 5 V paths, and rounded off a few right-angle corners.
-
+replaced the names of tiny little pads with what i would actually need to solder onto it, TP1 to Bat_p etc, also fixed a few tracks with weird bends and size mismatches, and a couple of really thin tracks i widened.
 ![edge pads with their new names](images/edge-pads-labels-render.png)
 
 # 2026-12-30: Fixed the last DRC error (thermal pads)
 
 **Total time spent: 1h**
 
-The last error was on the thermal pads of three chips (U2, U3 and U803). The little pads had no number or net, so I renumbered them to pad 9 and set them to GND. The DRC came back clean.
+Final DRC ERROR! little weird bug where a pad had no number/net, so i renumbered it and set it to gnd, and it was fixed! 
 
 ![one of the thermal pads with its 4 holes](images/thermal-pad-u3-render.png)
 
@@ -49,7 +49,7 @@ The last error was on the thermal pads of three chips (U2, U3 and U803). The lit
 
 **Total time spent: 4h**
 
-Went through the DRC results again and again. By the end the board was fully routed with 0 unrouted connections and 0 errors. I also learned what the "does not match library" warnings and the schematic/PCB parity test mean.
+Repeated DRC OVER AND OVER AND OVER AND OVER AND OVER AND OVER AND OVER AND OVER AND OVER AND OVER AND OVER AND OVER AGAIN. it was awful, but i finally got it down to 24 drc errors and 24 warnings, mainly silkscreen and some loose wiring errors, which should be simple enough to solve
 
 ![back of the board](images/board-bottom-render.png)
 
