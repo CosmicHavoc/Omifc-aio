@@ -73,7 +73,7 @@ Reconstructed from my entry list, not exact: finished a custom component I had b
 
 *(Text lost in the Forge database incident.)*
 
-Reconstructed from my entry list, not exact: added the LMR51430, a TI buck converter, and wired up its inductor, capacitors and feedback resistors for the board's 5 V supply.
+Reconstructed from my entry list, not exact: added the LMR51430, a TI buck converter (36 V in, 3 A out), and wired up its inductor, capacitors and feedback resistors for the power section.
 
 **Total time spent: 0.83 hours**
 
@@ -105,7 +105,7 @@ Reconstructed from my entry list, not exact: used STM32CubeMX, a program I didn'
 
 *(Text lost in the Forge database incident.)*
 
-Reconstructed from my entry list, not exact: placed the main STM32 microcontroller in the schematic.
+Reconstructed from my entry list, not exact: placed the main STM32 microcontroller in the schematic (I think the STM32F722, a 216 MHz Cortex-M7).
 
 **Total time spent: 0.42 hours**
 
@@ -113,7 +113,7 @@ Reconstructed from my entry list, not exact: placed the main STM32 microcontroll
 
 *(Text lost in the Forge database incident.)*
 
-Reconstructed from my entry list, not exact: added a supporting part by its part number, most likely a crystal for the microcontroller's clock.
+Reconstructed from my entry list, not exact: added a 25 MHz crystal (X322525MOB4SI) for the microcontroller's clock.
 
 **Total time spent: 0.17 hours**
 
@@ -121,7 +121,7 @@ Reconstructed from my entry list, not exact: added a supporting part by its part
 
 *(Text lost in the Forge database incident.)*
 
-Reconstructed from my entry list, not exact: added another supporting part by its part number, most likely the second crystal (a 32 kHz one for the clock).
+Reconstructed from my entry list, not exact: added a 32.768 kHz crystal (Q13FC13500004) for the microcontroller's real-time clock.
 
 **Total time spent: 0.08 hours**
 
